@@ -1,0 +1,12 @@
+# Only release documentation, the signed feed, and versioned patches belong here.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CHANGELOG.md
+!/SECURITY.md
+!/channel.dmu
+!/v[0-9]*/
+/v[0-9]*/*
+!/v[0-9]*/a-*.dmp
+!/v[0-9]*/w-*.dmp

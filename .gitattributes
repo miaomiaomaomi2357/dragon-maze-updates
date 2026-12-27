@@ -1,0 +1,6 @@
+# Keep the signed feed and binary patches byte-for-byte identical across platforms.
+*.dmu -text diff
+*.dmp binary
+*.md text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
