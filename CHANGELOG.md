@@ -4,6 +4,21 @@
 
 [返回更新指南](README.md) · [文件校验方法](SECURITY.md)
 
+## [2.2](https://github.com/miaomiaomaomi2357/dragon-maze-updates/releases/tag/v2.2) - 2026-12-27
+
+### 本版变化
+
+- 安卓默认横屏，适配手机、平板和折叠屏，修复顶部黑边。云动鸟飞，流星划过，星光闪烁。冰港有跃鲸，六首新曲。
+
+### 发行文件校验
+
+内部版本码为 `4`。可与[该版本签名清单](https://github.com/miaomiaomaomi2357/dragon-maze-updates/blob/v2.2/channel.dmu)对照。
+
+| 文件 | 字节数 | SHA-256 |
+| --- | ---: | --- |
+| `大肥龙迷宫.exe` | 20,383,204 | `538a4fd83515018f198aac6cf7771bbbf51cef39d9a910fe86f71636a7e41683` |
+| `大肥龙迷宫-安卓版.apk` | 19,564,354 | `44425842df8e6c86221023f6b83d283014a2b4efedfe3bbf8b2884b354354c72` |
+
 ## [2.1](https://github.com/miaomiaomaomi2357/dragon-maze-updates/releases/tag/v2.1) - 2026-12-27
 
 ### 新增
