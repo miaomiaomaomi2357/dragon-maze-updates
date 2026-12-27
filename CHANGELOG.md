@@ -4,6 +4,21 @@
 
 [返回更新指南](README.md) · [文件校验方法](SECURITY.md)
 
+## [2.3](https://github.com/miaomiaomaomi2357/dragon-maze-updates/releases/tag/v2.3) - 2026-12-27
+
+### 本版变化
+
+- 大肥龙新图标，棋盘更大。六关分时变奏，可选两套旧曲。新增通关动画与终曲。
+
+### 发行文件校验
+
+内部版本码为 `5`。可与[该版本签名清单](https://github.com/miaomiaomaomi2357/dragon-maze-updates/blob/v2.3/channel.dmu)对照。
+
+| 文件 | 字节数 | SHA-256 |
+| --- | ---: | --- |
+| `大肥龙迷宫.exe` | 49,260,217 | `c34e60a5747e90eb64444b6c994b3c1982d185ff42543c99e99c5a9eeccedb53` |
+| `大肥龙迷宫-安卓版.apk` | 48,602,768 | `ff3b36d78afbfda7dbeef70f21b6b75d1afd295411546d9019c389ef50140b37` |
+
 ## [2.2](https://github.com/miaomiaomaomi2357/dragon-maze-updates/releases/tag/v2.2) - 2026-12-27
 
 ### 本版变化
